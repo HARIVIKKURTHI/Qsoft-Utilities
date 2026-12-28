@@ -8,3 +8,4 @@ venv/
 .vscode/
 *.log
 static/qrcodes/
+qsoft.db
